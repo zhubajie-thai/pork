@@ -1,0 +1,19 @@
+
+{
+  "name": "zhubajie-premium-butchery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-grade e-commerce storefront for zhubajie heritage pork.",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "zustand": "^5.0.9",
+    "lucide-react": "^0.562.0",
+    "recharts": "^3.6.0",
+    "@google/genai": "^1.34.0"
+  }
+}
